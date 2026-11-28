@@ -9,7 +9,7 @@ set (RELEASE_SERVICE_COMPACT_VERSION "${RELEASE_SERVICE_VERSION_MAJOR}${RELEASE_
 
 project(KHelpCenter VERSION "6.0.${RELEASE_SERVICE_COMPACT_VERSION}")
 
-set(QT_MIN_VERSION "6.5.0")
+set(QT_MIN_VERSION "6.6.0")
 set(KF_MIN_VERSION "6.0.0")
 
 find_package(ECM ${KF_MIN_VERSION} REQUIRED NO_MODULE)
@@ -73,7 +73,7 @@ set_package_properties(LibXml2 PROPERTIES
     TYPE REQUIRED)
 
 ecm_set_disabled_deprecation_versions(
-    QT 6.5
+    QT 6.6
     KF 6.0
 )
 
