@@ -131,31 +131,7 @@ View::View(QWidget *parentWidget, KActionCollection *col)
     page()->profile()->installUrlSchemeHandler(QByteArrayLiteral("khelpcenter"), new HelpUrlSchemeHandler);
     page()->profile()->installUrlSchemeHandler(QByteArrayLiteral("man"), new HelpUrlSchemeHandler);
     page()->profile()->installUrlSchemeHandler(QByteArrayLiteral("info"), new HelpUrlSchemeHandler);
-    QString css = langLookup(QStringLiteral("kdoctools6-common/kde-default.css"));
-    if (!css.isEmpty()) {
-        QFile css_file(css);
-        if (css_file.open(QIODevice::ReadOnly)) {
-            QTextStream stream(&css_file);
-            QString stylesheet = stream.readAll().replace(QLatin1Char('"'), QLatin1Char(' '));
-            QWebEngineScript script;
-            QString s = QString::fromLatin1(
-                            "(function() {"
-                            "    css = document.createElement('style');"
-                            "    css.type = 'text/css';"
-                            "    css.id = '%1';"
-                            "    document.head.appendChild(css);"
-                            "    css.innerText = \"%2\";"
-                            "})()")
-                            .arg(QStringLiteral("default"))
-                            .arg(stylesheet.simplified());
-            script.setName(QStringLiteral("default"));
-            script.setSourceCode(s);
-            script.setInjectionPoint(QWebEngineScript::DocumentReady);
-            script.setRunsOnSubFrames(true);
-            script.setWorldId(QWebEngineScript::ApplicationWorld);
-            page()->scripts().insert(script);
-        }
-    }
+
     page()->installEventFilter(this);
     connect(page()->profile(), &QWebEngineProfile::downloadRequested, this, &View::downloadRequested);
 }
