@@ -225,7 +225,7 @@ void Navigator::insertSystemSettingsDocs(const QString &name, NavigatorItem *top
     topItem->setHidden(no_children_present);
 }
 
-void Navigator::insertKCMDocs(const QString &name, NavigatorItem *topItem, const QString &type)
+void Navigator::insertKCMDocs(const QString &name, NavigatorItem *topItem, const QString & /*type*/)
 {
     qCDebug(KHC_LOG) << "Requested KCM documents for ID" << name;
     QString systemsettingskontrolconstraint = QStringLiteral("[X-KDE-System-Settings-Parent-Category] != ''");
