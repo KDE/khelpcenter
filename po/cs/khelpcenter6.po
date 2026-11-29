@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2026-03-12 10:54+0100\n"
 "Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -344,8 +344,7 @@ msgstr "Aktualizuji rejstřík pro vyhledávání.... hotovo."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchTextEdit)
 #: pagesearchbar.ui:42
-#, fuzzy, kde-format
-#| msgid "Search..."
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Hledat..."
@@ -354,19 +353,19 @@ msgstr "Hledat..."
 #: pagesearchbar.ui:49
 #, kde-format
 msgid "Jump to next match"
-msgstr ""
+msgstr "Přejít na následující výskyt"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
 #: pagesearchbar.ui:62
 #, kde-format
 msgid "Jump to previous match"
-msgstr ""
+msgstr "Přejít na předchozí výskyt"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchCaseCheckButton)
 #: pagesearchbar.ui:75
 #, kde-format
 msgid "Match case sensitive"
-msgstr ""
+msgstr "Rozlišovat velikost písmen"
 
 #: printdoc.cpp:60
 #, kde-format
@@ -479,7 +478,7 @@ msgctxt "Label for Unknown search scope, that should never appear"
 msgid "unknown"
 msgstr "neznámý"
 
-#: view.cpp:345
+#: view.cpp:312 view.cpp:314 view.cpp:332
 #, kde-format
 msgid "Save Page"
 msgstr "Uložit stranu"

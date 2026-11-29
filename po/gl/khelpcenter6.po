@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:08+0000\n"
+"POT-Creation-Date: 2026-11-29 01:11+0000\n"
 "PO-Revision-Date: 2023-09-30 12:13+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Galician <proxecto@trasno.gal>\n"
@@ -491,7 +491,7 @@ msgctxt "Label for Unknown search scope, that should never appear"
 msgid "unknown"
 msgstr "descoñecido"
 
-#: view.cpp:345
+#: view.cpp:312 view.cpp:314 view.cpp:332
 #, kde-format
 msgid "Save Page"
 msgstr "Gardar a páxina"
