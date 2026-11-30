@@ -4,13 +4,13 @@
 # Luciano Montanaro <mikelima@cirulla.net>, 2008.
 # Pino Toscano <toscano.pino@tiscali.it>, 2009.
 # Federico Zenith <federico.zenith@member.fsf.org>, 2010, 2012, 2014.
-# Luigi Toscano <luigi.toscano@tiscali.it>, 2016, 2018, 2019, 2020, 2023.
+# SPDX-FileCopyrightText: 2016, 2018-2020, 2023, 2026 Luigi Toscano <luigi.toscano@tiscali.it>
 msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2023-09-29 13:19+0200\n"
+"PO-Revision-Date: 2026-11-27 00:14+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -345,8 +345,7 @@ msgstr "Aggiornamento indice di ricerca... completato."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchTextEdit)
 #: pagesearchbar.ui:42
-#, fuzzy, kde-format
-#| msgid "Search..."
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Cerca..."
@@ -355,19 +354,19 @@ msgstr "Cerca..."
 #: pagesearchbar.ui:49
 #, kde-format
 msgid "Jump to next match"
-msgstr ""
+msgstr "Passa alla corrispondenza successiva"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
 #: pagesearchbar.ui:62
 #, kde-format
 msgid "Jump to previous match"
-msgstr ""
+msgstr "Passa alla corrispondenza precedente"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchCaseCheckButton)
 #: pagesearchbar.ui:75
 #, kde-format
 msgid "Match case sensitive"
-msgstr ""
+msgstr "Distingui maiuscole/minuscole"
 
 #: printdoc.cpp:60
 #, kde-format
