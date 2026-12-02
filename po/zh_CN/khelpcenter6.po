@@ -349,25 +349,25 @@ msgstr "更新搜索索引... 完成。"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
-msgstr ""
+msgstr "查找..."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, nextButton)
 #: pagesearchbar.ui:49
 #, kde-format
 msgid "Jump to next match"
-msgstr ""
+msgstr "跳转到下一个匹配项"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
 #: pagesearchbar.ui:62
 #, kde-format
 msgid "Jump to previous match"
-msgstr ""
+msgstr "跳转到上一个匹配项"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchCaseCheckButton)
 #: pagesearchbar.ui:75
 #, kde-format
 msgid "Match case sensitive"
-msgstr ""
+msgstr "匹配区分大小写"
 
 #: printdoc.cpp:60
 #, kde-format
