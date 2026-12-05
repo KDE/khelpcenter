@@ -916,7 +916,7 @@ size changes via splitter moving, different in dolhin (context menu with 4 prede
 >).</para>
 
 <para
->Süzgeç girdisi, oturumlar arasında girilen son 10 süzgeci kaydeder. Birini kullanmak için girdinin sağındaki ok düğmesine basın ve istediğiniz süzgeç dizisini seçin. Otomatik tamamlama ok düğmesinin solundaki <guibutton
+>Süzgeç girdisi, oturumlar arasında girilen son 10 süzgeci kaydeder. Birini kullanmak için girdinin sağındaki ok düğmesine basın ve istediğiniz süzgeç dizgesini seçin. Otomatik tamamlama ok düğmesinin solundaki <guibutton
 >Metni Temizle</guibutton
 > düğmesine basarak süzgeci devre dışı bırakabilirsiniz.</para>
 
@@ -1496,7 +1496,7 @@ Copy documentation from Kate/KWrite here or keep in sync with kate/menus.docbook
 <para
 ><guilabel
 >Yer tutucular kullan</guilabel
-> onay kutusunu seçerek, bulunan metni yeni metinde yeniden kullanabilirsiniz. Bazen geri başvurular olarak da bilinen yer tutucular, bulunan metnin tümü veya bir kısmı ile değiştirilecek özel bir karakter dizisidir. Örneğin, <quote
+> onay kutusunu seçerek, bulunan metni yeni metinde yeniden kullanabilirsiniz. Bazen geri başvurular olarak da bilinen yer tutucular, bulunan metnin tümü veya bir kısmı ile değiştirilecek özel bir dizgedir. Örneğin, <quote
 >\0</quote
 >, tüm bulunan metni temsil eder.</para>
 <para
