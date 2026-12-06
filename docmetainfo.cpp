@@ -69,6 +69,13 @@ DocEntry *DocMetaInfo::addDocEntry(const QFileInfo &fi)
     DocEntry *entry = new DocEntry();
 
     if (entry->readFromFile(fi)) {
+        const QString id = entry->identifier();
+        if (mDocIdentifiers.contains(id)) {
+            qCDebug(KHC_LOG) << "DocMetaInfo::addDocEntry(): skipping duplicate entry" << fi.absoluteFilePath();
+            delete entry;
+            return nullptr;
+        }
+        mDocIdentifiers.insert(id);
         if (!lang.isEmpty() && lang != mLanguages.first()) {
             QMap<QString, QString>::Iterator it = mLanguageNames.find(lang);
             if (it == mLanguageNames.end()) {
@@ -168,6 +175,10 @@ DocEntry *DocMetaInfo::scanMetaInfoDir(const QString &dirName, DocEntry *parent)
 
 DocEntry *DocMetaInfo::addDirEntry(const QDir &dir, DocEntry *parent)
 {
+    if (DocEntry *existing = mDirEntries.value({parent, dir.dirName()})) {
+        return existing;
+    }
+
     DocEntry *dirEntry = addDocEntry(QFileInfo(dir.absoluteFilePath(QStringLiteral(".directory"))));
 
     if (!dirEntry) {
@@ -179,6 +190,8 @@ DocEntry *DocMetaInfo::addDirEntry(const QDir &dir, DocEntry *parent)
     dirEntry->setDirectory(true);
     if (parent)
         parent->addChild(dirEntry);
+
+    mDirEntries.insert({parent, dir.dirName()}, dirEntry);
 
     return dirEntry;
 }

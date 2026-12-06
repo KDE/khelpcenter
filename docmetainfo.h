@@ -9,6 +9,8 @@
 
 #include <QDir>
 #include <QMap>
+#include <QPair>
+#include <QSet>
 
 #include "docentry.h"
 
@@ -69,6 +71,9 @@ private:
     QStringList mLanguages;
 
     QMap<QString, QString> mLanguageNames;
+
+    QSet<QString> mDocIdentifiers;
+    QMap<QPair<DocEntry *, QString>, DocEntry *> mDirEntries;
 
     static bool mLoaded;
 
