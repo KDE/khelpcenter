@@ -2,36 +2,35 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2006-12-17 12:18+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-12-06 17:07+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: application.cpp:30
-#, fuzzy, kde-format
-#| msgid "Document to be indexed"
+#, kde-format
 msgid "Documentation to open"
-msgstr "Indekslash uchun hujjat"
+msgstr "Oçiladigan hujjat"
 
 #: application.cpp:103 application.cpp:105
 #, kde-format
@@ -39,40 +38,39 @@ msgid "Help Center"
 msgstr "Yordam markazi"
 
 #: application.cpp:107
-#, fuzzy, kde-format
-#| msgid "(c) 1999-2003, The KHelpCenter developers"
+#, kde-format
 msgid "(c) 1999-2023, The KHelpCenter developers"
-msgstr "(C) 1999-2003, KHelpCenter tuzuvchilari"
+msgstr "(c) 1999-2023, KHelpCenter işlab çiquvçilari"
 
 #: application.cpp:109
 #, kde-format
 msgid "Current maintainer"
-msgstr ""
+msgstr "Joriy taʼminotçi"
 
 #: application.cpp:110
 #, kde-format
 msgid "Xapian-based search, lot of bugfixes"
-msgstr ""
+msgstr "Xapian asosidagi qidiruv, köplab xatolar tuzatişi"
 
 #: application.cpp:111
 #, kde-format
 msgid "Former maintainer"
-msgstr ""
+msgstr "Oldingi taʼminotçi"
 
 #: application.cpp:113
 #, kde-format
 msgid "Original Author"
-msgstr "Birinchi muallif"
+msgstr "Asl muallif"
 
 #: application.cpp:114
 #, kde-format
 msgid "Info page support"
-msgstr "Info varaqlarini qoʻllash"
+msgstr "Info sahifalarini qöllab-quvvatlaş"
 
 #: docmetainfo.cpp:36
 #, kde-format
 msgid "Top-Level Documentation"
-msgstr ""
+msgstr "Yuqori darajadagi hujjatlar"
 
 #: docmetainfo.cpp:79
 #, kde-format
@@ -81,129 +79,123 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: docmetainfo.cpp:112
-#, fuzzy, kde-format
-#| msgid "English"
+#, kde-format
 msgctxt "Describes documentation entries that are in English"
 msgid "English"
-msgstr "Inglizcha"
+msgstr "Inglizça"
 
 #: fontdialog.cpp:36
 #, kde-format
 msgid "Font Configuration"
-msgstr "Shriftni moslash"
+msgstr "Şriftni sozlaş"
 
 #: fontdialog.cpp:62
 #, kde-format
 msgid "Sizes"
-msgstr "Oʻlchami"
+msgstr "Ölçamlar"
 
 #: fontdialog.cpp:66
-#, fuzzy, kde-format
-#| msgid "M&inimum font size:"
+#, kde-format
 msgctxt "The smallest size a will have"
 msgid "M&inimum font size:"
-msgstr "Shriftning eng &kichik oʻlchami:"
+msgstr "Eng &kiçik şrift ölçami:"
 
 #: fontdialog.cpp:73
-#, fuzzy, kde-format
-#| msgid "M&edium font size:"
+#, kde-format
 msgctxt "The normal size a font will have"
 msgid "M&edium font size:"
-msgstr "Shriftning oʻ&rtacha oʻlchami:"
+msgstr "Ö&rtaça şrift ölçami:"
 
 #: fontdialog.cpp:83
 #, kde-format
 msgid "Fonts"
-msgstr ""
+msgstr "Şriftlar"
 
 #: fontdialog.cpp:87
 #, kde-format
 msgid "S&tandard font:"
-msgstr "&Andoza shrifti:"
+msgstr "&Standart şrift:"
 
 #: fontdialog.cpp:93
 #, kde-format
 msgid "F&ixed font:"
-msgstr "&Eni oʻzgarmaydigan shrift:"
+msgstr "&Eni özgarmas şrift:"
 
 #: fontdialog.cpp:99
 #, kde-format
 msgid "S&erif font:"
-msgstr "Sans serif shr&ifti:"
+msgstr "S&erif şrifti:"
 
 #: fontdialog.cpp:105
 #, kde-format
 msgid "S&ans serif font:"
-msgstr "Sans serif shr&ifti:"
+msgstr "S&ans serif şrifti:"
 
 #: fontdialog.cpp:111
 #, kde-format
 msgid "&Italic font:"
-msgstr "Qiya shri&fti:"
+msgstr "&Qiya (kursiv) şrift:"
 
 #: fontdialog.cpp:117
 #, kde-format
 msgid "&Fantasy font:"
-msgstr "Fantas&y shrift:"
+msgstr "&Fantaziya şrifti:"
 
 #: fontdialog.cpp:126
 #, kde-format
 msgid "Encoding"
-msgstr "Kodlash usuli"
+msgstr "Kodlaş"
 
 #: fontdialog.cpp:131
 #, kde-format
 msgid "&Default encoding:"
-msgstr "Andoza ko&dlash usuli:"
+msgstr "&Standart kodlaş:"
 
 #: fontdialog.cpp:136 fontdialog.cpp:198
 #, kde-format
 msgid "Use Language Encoding"
-msgstr "Tilning kodlash usulini ishlatish"
+msgstr "Til kodlaşidan foydalaniş"
 
 #: fontdialog.cpp:140
 #, kde-format
 msgid "&Font size adjustment:"
-msgstr "Shriftning oʻlchamini &moslash:"
+msgstr "Şrift &ölçamini sozlaş:"
 
 #: glossary.cpp:74
 #, kde-format
 msgid "By Topic"
-msgstr "Mavzu boʻyicha"
+msgstr "Mavzu böyiça"
 
 #: glossary.cpp:78 infotree.cpp:76
 #, kde-format
 msgid "Alphabetically"
-msgstr "Alifbo boʻyicha"
+msgstr "Alifbo böyiça"
 
 #: glossary.cpp:130
-#, fuzzy, kde-format
-#| msgid "Rebuilding cache..."
+#, kde-format
 msgid "Rebuilding glossary cache..."
-msgstr "Kesh qaytadan yaratilmoqda..."
+msgstr "Atamalar luğati keşi qayta yaratilmoqda..."
 
 #: glossary.cpp:178
 #, kde-format
 msgid "Rebuilding cache... done."
-msgstr "Kesh qaytadan yaratilmoqda... tayyor."
+msgstr "Keş qayta yaratilmoqda... tayyor."
 
 #: grantleeformatter.cpp:97
-#, fuzzy, kde-format
-#| msgid "KDE Glossary"
+#, kde-format
 msgctxt "%1 is a glossary term"
 msgid "KDE Glossary: %1"
-msgstr "KDE atamalar"
+msgstr "KDE atamalar luğati: %1"
 
 #: grantleeformatter.cpp:98
 #, kde-format
 msgid "KDE Glossary"
-msgstr "KDE atamalar"
+msgstr "KDE atamalar luğati"
 
 #: grantleeformatter.cpp:102
-#, fuzzy, kde-format
-#| msgid "See also: "
+#, kde-format
 msgid "See also: %1"
-msgstr "Bunga ham qarang: "
+msgstr "Şuningdek qarang: %1"
 
 #: grantleeformatter.cpp:122
 #, kde-format
@@ -213,59 +205,59 @@ msgstr "Qidiruv natijalari"
 #: grantleeformatter.cpp:123 searchengine.cpp:266
 #, kde-format
 msgid "Search Results for '%1':"
-msgstr "'%1' uchun qidiruv natijalari:"
+msgstr "«%1» uçun qidiruv natijalari:"
 
 #: infotree.cpp:79
 #, kde-format
 msgid "By Category"
-msgstr "Turkum boʻyicha"
+msgstr "Turkum böyiça"
 
 #. i18n: ectx: label, entry, group (Search)
 #: khelpcenter.kcfg:31
 #, kde-format
 msgid "Path to index directory."
-msgstr "Indeks direktoriyasiga yoʻl."
+msgstr "Indeks katalogiga yöl."
 
 #. i18n: ectx: whatsthis, entry, group (Search)
 #: khelpcenter.kcfg:32
 #, kde-format
 msgid "Path to directory containing search indices."
-msgstr ""
+msgstr "Qidiruv indekslarini saqlovçi katalogga yöl."
 
 #. i18n: ectx: label, entry, group (Layout)
 #: khelpcenter.kcfg:46
 #, kde-format
 msgid "Currently visible navigator tab"
-msgstr ""
+msgstr "Hozir körinadigan navigator varaği"
 
 #. i18n: ectx: Menu (edit)
 #: khelpcenterui.rc:5
 #, kde-format
 msgid "&Edit"
-msgstr ""
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (view)
 #: khelpcenterui.rc:13
 #, kde-format
 msgid "&View"
-msgstr ""
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (go)
 #: khelpcenterui.rc:24
 #, kde-format
 msgid "&Go"
-msgstr "Oʻ&tish"
+msgstr "Ö&tiş"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: khelpcenterui.rc:41
 #, kde-format
 msgid "Main Toolbar"
-msgstr ""
+msgstr "Asosiy asboblar paneli"
 
 #: mainwindow.cpp:61
 #, kde-format
 msgid "Search Error Log"
-msgstr ""
+msgstr "Qidiruv xatolari jurnali"
 
 #: mainwindow.cpp:118
 #, kde-format
@@ -290,123 +282,119 @@ msgstr "Mundarija"
 #: mainwindow.cpp:207
 #, kde-format
 msgid "Go back to the table of contents"
-msgstr "Mundarijaga qaytish"
+msgstr "Mundarijaga qaytiş"
 
 #: mainwindow.cpp:233
 #, kde-format
 msgid "&Last Search Result"
-msgstr "&Oxirgi qidiruvning natijasi"
+msgstr "&Oxirgi qidiruv natijasi"
 
 #: mainwindow.cpp:261
 #, kde-format
 msgctxt "@title:menu"
 msgid "&Bookmarks"
-msgstr ""
+msgstr "&Xatçöplar"
 
 #: navigator.cpp:64
-#, fuzzy, kde-format
-#| msgid "&Search"
+#, kde-format
 msgid "Search..."
-msgstr "Qid&irish"
+msgstr "Qidiriş..."
 
 #: navigator.cpp:119
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Contents"
 msgstr "&Mundarija"
 
 #: navigator.cpp:128
 #, kde-format
 msgid "Search Options"
-msgstr "Qidirish parametrlari"
+msgstr "Qidiruv parametrlari"
 
 #: navigator.cpp:135
 #, kde-format
 msgid "G&lossary"
-msgstr "&Atamalar"
+msgstr "&Atamalar luğati"
 
 #: navigator.cpp:483
 #, kde-format
 msgid "Start Page"
-msgstr "Birinchi bet"
+msgstr "Boş sahifa"
 
 #: navigator.cpp:484
 #, kde-format
 msgid "KDE Help Center"
-msgstr "KDE yordam markazi"
+msgstr "KDE Yordam markazi"
 
 #: navigator.cpp:568
 #, kde-format
 msgid "Unable to run search program."
-msgstr "Qidiruv dasturini ishga tushirib boʻlmadi."
+msgstr "Qidiruv dasturini işga tuşirib bölmadi."
 
 #: navigator.cpp:660
-#, fuzzy, kde-format
-#| msgid "Build Search Index..."
+#, kde-format
 msgid "Updating search index..."
-msgstr "Qidiruv indeksini yaratish"
+msgstr "Qidiruv indeksi yangilanmoqda..."
 
 #: navigator.cpp:671
-#, fuzzy, kde-format
-#| msgid "Rebuilding cache... done."
+#, kde-format
 msgid "Updating search index... done."
-msgstr "Kesh qaytadan yaratilmoqda... tayyor."
+msgstr "Qidiruv indeksi yangilanmoqda... tayyor."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchTextEdit)
 #: pagesearchbar.ui:42
-#, fuzzy, kde-format
-#| msgid "&Search"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
-msgstr "Qid&irish"
+msgstr "Qidiriş..."
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, nextButton)
 #: pagesearchbar.ui:49
 #, kde-format
 msgid "Jump to next match"
-msgstr ""
+msgstr "Keyingi moslikka ötiş"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
 #: pagesearchbar.ui:62
 #, kde-format
 msgid "Jump to previous match"
-msgstr ""
+msgstr "Oldingi moslikka ötiş"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchCaseCheckButton)
 #: pagesearchbar.ui:75
 #, kde-format
 msgid "Match case sensitive"
-msgstr ""
+msgstr "Katta-kiçik harflarni farqlaş"
 
 #: printdoc.cpp:60
 #, kde-format
 msgid "Could not generate print preview."
-msgstr ""
+msgstr "Çop etişdan oldin körişni yaratib bölmadi."
 
 #: printdoc.cpp:96
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Document"
-msgstr ""
+msgstr "Hujjatni çop etiş"
 
 #: searchengine.cpp:62
 #, kde-format
 msgid "Error: No document type specified."
-msgstr "Xato: Hech qanday hujjatning turi koʻrsatilmagan."
+msgstr "Xato: hujjat turi körsatilmagan."
 
 #: searchengine.cpp:64
 #, kde-format
 msgid "Error: No search handler for document type '%1'."
-msgstr ""
+msgstr "Xato: «%1» hujjat turi uçun qidiruv işlovçisi yöq."
 
 #: searchengine.cpp:234
 #, kde-format
 msgid "No valid search handler found."
-msgstr ""
+msgstr "Yaroqli qidiruv işlovçisi topilmadi."
 
 #: searchhandler.cpp:38
 #, kde-format
 msgid "Error executing search command '%1'."
-msgstr ""
+msgstr "«%1» qidiruv buyruğini bajarişda xatolik."
 
 #: searchhandler.cpp:76
 #, kde-format
@@ -416,17 +404,17 @@ msgstr "Xato: %1"
 #: searchhandler.cpp:139 searchhandler.cpp:144
 #, kde-format
 msgid "'%1' not found, check your installation"
-msgstr ""
+msgstr "«%1» topilmadi, örnatilişni tekşiring"
 
 #: searchhandler.cpp:149
 #, kde-format
 msgid "'%1' not found, install the package containing it"
-msgstr ""
+msgstr "«%1» topilmadi, uni öz içiga olgan paketni örnating"
 
 #: searchhandler.cpp:194
 #, kde-format
 msgid "No search command or URL specified."
-msgstr ""
+msgstr "Qidiruv buyruği yoki URL körsatilmagan."
 
 #: searchwidget.cpp:41
 #, kde-format
@@ -446,266 +434,49 @@ msgstr "&Usul:"
 #: searchwidget.cpp:62
 #, kde-format
 msgid "Max. &results:"
-msgstr "&Natij. eng koʻp soni:"
+msgstr "Maks. &natijalar:"
 
 #: searchwidget.cpp:77
 #, kde-format
 msgid "&Scope selection:"
-msgstr "Chegarani &tanlash:"
+msgstr "&Qamrovni tanlaş:"
 
 #: searchwidget.cpp:85
 #, kde-format
 msgid "Scope"
-msgstr "Chegara"
+msgstr "Qamrov"
 
 #: searchwidget.cpp:337
-#, fuzzy, kde-format
-#| msgid "Custom"
+#, kde-format
 msgctxt "Label for searching documentation using custom (user defined) scope"
 msgid "Custom"
-msgstr "Boshqa"
+msgstr "Maxsus"
 
 #: searchwidget.cpp:339
 #, kde-format
 msgctxt "Label for searching documentation using default search scope"
 msgid "Default"
-msgstr ""
+msgstr "Standart"
 
 #: searchwidget.cpp:341
-#, fuzzy, kde-format
-#| msgid "All"
+#, kde-format
 msgctxt "Label for searching documentation in all subsections"
 msgid "All"
 msgstr "Hammasi"
 
 #: searchwidget.cpp:343
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "Label for scope that deselects all search subsections"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: searchwidget.cpp:345
-#, fuzzy, kde-format
-#| msgid "unknown"
+#, kde-format
 msgctxt "Label for Unknown search scope, that should never appear"
 msgid "unknown"
 msgstr "nomaʼlum"
 
 #: view.cpp:312 view.cpp:314 view.cpp:332
-#, fuzzy, kde-format
-#| msgid "Start Page"
+#, kde-format
 msgid "Save Page"
-msgstr "Birinchi bet"
-
-#~ msgid "Previous Page"
-#~ msgstr "Oldingi bet"
-
-#~ msgid "Moves to the previous page of the document"
-#~ msgstr "Hujjatning oldingi betiga oʻtish"
-
-#~ msgid "Next Page"
-#~ msgstr "Keyingi bet"
-
-#~ msgid "Moves to the next page of the document"
-#~ msgstr "Hujjatning keyingi betiga oʻtish"
-
-#~ msgid "Configure Fonts..."
-#~ msgstr "Shriftlarni moslash"
-
-#~ msgid "Increase Font Sizes"
-#~ msgstr "Shriftni kattalashtirish"
-
-#~ msgid "Decrease Font Sizes"
-#~ msgstr "Shriftni kichiklashtirish"
-
-#~ msgid "Copy Link Address"
-#~ msgstr "Bogʻ manzilidan nusxa olish"
-
-#, fuzzy
-#~ msgid "Error"
-#~ msgstr "Xato: %1"
-
-#~ msgid ""
-#~ "Unable to show selected glossary entry: unable to open file 'glossary."
-#~ "html.in'!"
-#~ msgstr ""
-#~ "Tanlangan atamani koʻrsatib boʻlmaydi. 'glossary.html.in' fayli topilmadi!"
-
-#~ msgid "ht://dig"
-#~ msgstr "ht://dig"
-
-#~ msgid "Information about where to get the ht://dig package."
-#~ msgstr "ht://dig paketini qaerdan olish mumkinligi haqida maʼlumot."
-
-#~ msgid "Program Locations"
-#~ msgstr "Dasturlar joylari"
-
-#~ msgid "htsearch:"
-#~ msgstr "htsearch:"
-
-#~ msgid "Enter the URL of the htsearch CGI program."
-#~ msgstr "Htsearch CGI dasturining URL'ni kiriting."
-
-#~ msgid "Indexer:"
-#~ msgstr "Indekslovchi:"
-
-#~ msgid "Enter the path to your htdig indexer program here."
-#~ msgstr "Htdig indekslovchi dasturiga yoʻlni kiriting."
-
-#~ msgid "htdig database:"
-#~ msgstr "htdig maʼlumot bazasi:"
-
-#~ msgid "Enter the path to the htdig database folder."
-#~ msgstr "htdig maʼlumot bazasining yoʻlini kiriting."
-
-#~ msgid "Change Index Folder"
-#~ msgstr "Indeks jildini oʻzgartirish"
-
-#~ msgid "Index folder:"
-#~ msgstr "Indeks jildi:"
-
-#~ msgid "Build Search Indices"
-#~ msgstr "Qidiruv indekslarini yaratish"
-
-#~ msgid "Index creation finished."
-#~ msgstr "Indeks yaratish tugadi."
-
-#, fuzzy
-#~ msgctxt "Label for stopping search index generation before completion"
-#~ msgid "Stop"
-#~ msgstr "Chegara"
-
-#, fuzzy
-#~| msgid "Details >>"
-#~ msgid "Details <<"
-#~ msgstr "Tafsilotlar >>"
-
-#~ msgid "Details >>"
-#~ msgstr "Tafsilotlar >>"
-
-#~ msgid "Build Search Index"
-#~ msgstr "Qidiruv indeksini yaratish"
-
-#~ msgid "Build Index"
-#~ msgstr "Indeksini yaratish"
-
-#~ msgid "Search Scope"
-#~ msgstr "Qidirishni chegaralash"
-
-#~ msgid "Status"
-#~ msgstr "Holati"
-
-#~ msgid "Change..."
-#~ msgstr "Oʻzgartirish"
-
-#~ msgid ""
-#~ "<qt>The folder <b>%1</b> does not exist; unable to create index.</qt>"
-#~ msgstr "<qt><b>%1</b> jildi mavjud emas. Indeksni yaratib boʻlmadi.</qt>"
-
-#, fuzzy
-#~| msgid "Missing"
-#~ msgctxt "Describes the status of a documentation index that is missing"
-#~ msgid "Missing"
-#~ msgstr "Yetishmayapti"
-
-#, fuzzy
-#~| msgid "Document '%1' (%2):\n"
-#~ msgctxt ""
-#~ " Generic prefix label for error messages when creating documentation "
-#~ "index, first arg is the document's identifier, second is the document's "
-#~ "name"
-#~ msgid "Document '%1' (%2):\n"
-#~ msgstr "Hujjat '%1' (%2):\n"
-
-#~ msgid "Failed to build index."
-#~ msgstr "Indeksni yaratish muvaffaqiyatsiz tugadi."
-
-#~ msgid "Unable to start command '%1'."
-#~ msgstr "Buyruqni '%1' bajarib boʻlmadi."
-
-#~ msgid "KHelpCenter Index Builder"
-#~ msgstr "KHelpCenter indeks yaratuvchi"
-
-#~ msgid "Document to be indexed"
-#~ msgstr "Indekslash uchun hujjat"
-
-#~ msgid "Index directory"
-#~ msgstr "Indeks direktoriyasi"
-
-#~ msgid ""
-#~ "A search index does not yet exist. Do you want to create the index now?"
-#~ msgstr "Qidiruv indeksi hali mavjud emas. Indeksni yaratishni istaysizmi?"
-
-#~ msgid "Create"
-#~ msgstr "Yaratish"
-
-#~ msgid "Do Not Create"
-#~ msgstr "Yaratilmasin"
-
-#~ msgid "Build Search &Index..."
-#~ msgstr "Qidiruv indeksini &yaratish"
-
-#~ msgid "The KDE Help Center"
-#~ msgstr "KDE yordam markazi"
-
-#~ msgid "(c) 2003, The KHelpCenter developers"
-#~ msgstr "(C) 2003, KHelpCenter tuzuvchilari"
-
-#, fuzzy
-#~| msgid "Details <<"
-#~ msgid "Details &lt;&lt;"
-#~ msgstr "Tafsilotlar <<"
-
-#, fuzzy
-#~| msgid "Details <<"
-#~ msgid "Details &gt;&gt;"
-#~ msgstr "Tafsilotlar <<"
-
-#~ msgid "URL to display"
-#~ msgstr "Koʻrsatish uchun URL"
-
-#~ msgid "ht://dig home page"
-#~ msgstr "ht://dig veb-sahifasi"
-
-#~ msgid "Conquer your Desktop!"
-#~ msgstr "Ish stolingizni moslang!"
-
-#~ msgid "Welcome to the K Desktop Environment"
-#~ msgstr "KDE'ga marhamat"
-
-#~ msgid "What is the K Desktop Environment?"
-#~ msgstr "KDE nima oʻzi?"
-
-#~ msgid "Contacting the KDE Project"
-#~ msgstr "KDE loyihasi bilan bogʻlanish"
-
-#~ msgid "Supporting the KDE Project"
-#~ msgstr "KDE loyihasini qoʻllab-quvvatlash"
-
-#~ msgid "Useful links"
-#~ msgstr "Foydali manzillar"
-
-#~ msgid "Getting the most out of KDE"
-#~ msgstr "KDE'dan unumli foydalanish"
-
-#~ msgid "General Documentation"
-#~ msgstr "Umumiy qoʻllanma"
-
-#~ msgid "KDE Users' guide"
-#~ msgstr "KDE boʻyicha yoʻlkoʻrsatgich"
-
-#~ msgid "Frequently asked questions"
-#~ msgstr "Tez-tez soʻraladigan savollar"
-
-#~ msgid "Basic Applications"
-#~ msgstr "Asosiy dasturlar"
-
-#~ msgid "The KDE Control Center"
-#~ msgstr "KDE boshqaruv markazi"
-
-#~ msgid "The Konqueror File manager and Web Browser"
-#~ msgstr "Konqueror - fayl boshqaruvchi va veb-brauzer"
-
-#~ msgid "Clear search"
-#~ msgstr "Qidiruvni tozalash"
+msgstr "Sahifani saqlaş"
