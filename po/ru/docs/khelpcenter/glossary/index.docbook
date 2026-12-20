@@ -446,7 +446,7 @@ otherterm="gloss-kbuildsycoca"
 >Переключатель рабочих столов</glossterm>
 			<glossdef
 ><para
->Переключатель рабочих столов — это маленькая программа или аплет на панели, которая показывает положение окон на рабочем столе. Если подключено несколько рабочих столов, она предоставляет их общий обзор.</para
+>Переключатель рабочих столов — это маленькая программа или виджет на панели, которая показывает положение окон на рабочем столе. Если подключено несколько рабочих столов, она предоставляет их общий обзор.</para
 ><glossseealso otherterm="gloss-kde"
 >&kde;</glossseealso
 > <glossseealso otherterm="gloss-application-starter"
@@ -483,7 +483,7 @@ otherterm="gloss-kbuildsycoca"
 >Комнаты</glossterm>
 			<glossdef
 ><para
->Комнаты — это наборы виджетов &plasma;, которые обладают своими собственными обоями.&newpara; Они в чём-то схожи с рабочими столами, но не являются их аналогом. Например, есть «рабочая комната» с RSS-лентами фиксаций, списком задач и представлением папок с относящимися к работе файлами, неброскими обоями.&newpara; Рядом с ней находится «комната досуга» с предпросмотром семейных фотографий, RSS-лентами любимых блогов, представлением папок с коллекцией фильмов, аплетом Twitter, яркими обоями с любимой музыкальной группой.&newpara; Ровно в 17:00 выполняется переход из рабочей комнаты в комнату досуга.&newpara; Подробнее:&newpara; &linkstart;"https://userbase.kde.org/Plasma"&linkmid;Plasma FAQ&linkend;</para
+>Комнаты — это наборы виджетов &plasma;, которые обладают своими собственными обоями.&newpara; Они в чём-то схожи с рабочими столами, но не являются их аналогом. Например, есть «рабочая комната» с RSS-лентами фиксаций, списком задач и представлением папок с относящимися к работе файлами, неброскими обоями.&newpara; Рядом с ней находится «комната досуга» с предпросмотром семейных фотографий, RSS-лентами любимых блогов, представлением папок с коллекцией фильмов, виджетом Twitter, яркими обоями с любимой музыкальной группой.&newpara; Ровно в 17:00 выполняется переход из рабочей комнаты в комнату досуга.&newpara; Подробнее:&newpara; &linkstart;"https://userbase.kde.org/Plasma"&linkmid;Plasma FAQ&linkend;</para
 ><glossseealso otherterm="gloss-kde"
 >&kde;</glossseealso
 > <glossseealso otherterm="gloss-virtualdesktops"
@@ -643,7 +643,7 @@ otherterm="gloss-kbuildsycoca"
 >Plasma</glossterm>
 			<glossdef
 ><para
->&plasma; является заменой KDesktop, &kicker; и SuperKaramba. Аплеты теперь называются виджетами, и они очень разнообразны: от информационных виджетов до мини-приложений наподобие калькулятора или словаря.&newpara; Подробнее: &newpara; &linkstart;"https://ru.wikipedia.org/wiki/KDE_Plasma_5"&linkmid;Википедия: KDE Plasma 5&linkend;&newpara; &linkstart;"https://www.kde.org/workspaces/"&linkmid;Рабочая среда Plasma&linkend;&newpara; &linkstart;"https://userbase.kde.org/Plasma"&linkmid;Plasma&linkend;</para
+>&plasma; является заменой KDesktop, &kicker; и SuperKaramba. Апплеты теперь называются виджетами, и они очень разнообразны: от информационных виджетов до мини-приложений наподобие калькулятора или словаря.&newpara; Подробнее: &newpara; &linkstart;"https://ru.wikipedia.org/wiki/KDE_Plasma_5"&linkmid;Википедия: KDE Plasma 5&linkend;&newpara; &linkstart;"https://www.kde.org/workspaces/"&linkmid;Рабочая среда Plasma&linkend;&newpara; &linkstart;"https://userbase.kde.org/Plasma"&linkmid;Plasma&linkend;</para
 ><glossseealso otherterm="gloss-kde"
 >&kde;</glossseealso
 > <glossseealso otherterm="gloss-kicker"
