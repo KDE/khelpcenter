@@ -108,7 +108,7 @@
 >Çalışan Ortam (Live Media)</title>
 
 <para
->Bazı &Linux; ve &BSD; dağıtımları, çalışan ortamlar (live media) sunarlar. Çalışan ortamlar, sisteminize hiçbir şey kurmadan &plasma-desktop;’nü denemenizi sağlar. Yalnızca bir CD takmak veya USB sürücüsü bağlamak ve sistemi oradan başlatmak (önyüklemek) yeterlidir. Eğer denerken gördüğünüz ortamı severseniz aynı ortam (birçoğu) size bu yazılımı sabit diskinize kurma seçeneği de sunar.</para>
+>Bazı &Linux; ve &BSD; dağıtımları, çalışan ortamlar (live media) sunarlar. Çalışan ortamlar, sisteminize hiçbir şey kurmadan &plasma-desktop;’nü denemenizi sağlar. Yalnızca bir CD takmak veya USB sürücüsü bağlamak ve sistemi oradan başlatmak (ön yüklemek) yeterlidir. Eğer denerken gördüğünüz ortamı severseniz aynı ortam (birçoğu) size bu yazılımı sabit diskinize kurma seçeneği de sunar.</para>
 
 <para
 >&kde; web sayfasında, &kde; çalışma alanını ve uygulamalarını sunan dağıtımların <ulink url="https://www.kde.org/download/distributions.php"
