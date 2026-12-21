@@ -1292,7 +1292,7 @@
 ></term>
 <listitem
 ><para
->Dosyanın o anda seçili olan kısmını kaldırır ve panoya arabelleğine bir kopyasını yerleştirir. </para
+>Dosyanın o anda seçili olan kısmını kaldırır ve panoya ara belleğine bir kopyasını yerleştirir. </para
 ></listitem>
 </varlistentry>
 
@@ -1313,7 +1313,7 @@
 ></term>
 <listitem
 ><para
->Dosyanın seçili bölümünün bir kopyasını (varsa) pano arabelleğine yerleştirir. </para
+>Dosyanın seçili bölümünün bir kopyasını (varsa) pano ara belleğine yerleştirir. </para
 ></listitem>
 </varlistentry>
 
@@ -1334,7 +1334,7 @@
 ></term>
 <listitem
 ><para
->Pano arabelleğindeki ilk ögeyi, varsa dosyadaki geçerli konuma kopyalar. </para
+>Pano ara belleğindeki ilk ögeyi, varsa dosyadaki geçerli konuma kopyalar. </para
 ></listitem>
 </varlistentry>
 
