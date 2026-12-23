@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:11+0000\n"
-"PO-Revision-Date: 2024-03-10 11:24+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -37,7 +38,7 @@ msgstr "brunais@gmail.com, locale@aleksejs.id.lv, toms.trasuns@posteo.net"
 #: application.cpp:30
 #, kde-format
 msgid "Documentation to open"
-msgstr "Atveramais dokuments"
+msgstr "Atveramā dokumentācija"
 
 #: application.cpp:103 application.cpp:105
 #, kde-format
@@ -47,7 +48,7 @@ msgstr "Palīdzības centrs"
 #: application.cpp:107
 #, kde-format
 msgid "(c) 1999-2023, The KHelpCenter developers"
-msgstr "(c) 1999—2023, „KHelpCenter“ izstrādātāji"
+msgstr "(c) 1999-2023, „KHelpCenter“ izstrādātāji"
 
 #: application.cpp:109
 #, kde-format
@@ -111,12 +112,12 @@ msgstr "M&inimālais fonta izmērs:"
 #, kde-format
 msgctxt "The normal size a font will have"
 msgid "M&edium font size:"
-msgstr "V&idējs fonta izmērs:"
+msgstr "V&idējais fonta izmērs:"
 
 #: fontdialog.cpp:83
 #, kde-format
 msgid "Fonts"
-msgstr "Fonts"
+msgstr "Fonti"
 
 #: fontdialog.cpp:87
 #, kde-format
@@ -146,7 +147,7 @@ msgstr "&Slīpraksta fonts:"
 #: fontdialog.cpp:117
 #, kde-format
 msgid "&Fantasy font:"
-msgstr "&Fantāziju fonts:"
+msgstr "&Dekoratīvais fonts:"
 
 #: fontdialog.cpp:126
 #, kde-format
@@ -156,7 +157,7 @@ msgstr "Kodējums"
 #: fontdialog.cpp:131
 #, kde-format
 msgid "&Default encoding:"
-msgstr "&Noklusētais kodējums:"
+msgstr "&Noklusējuma kodējums:"
 
 #: fontdialog.cpp:136 fontdialog.cpp:198
 #, kde-format
@@ -181,12 +182,12 @@ msgstr "Alfabētiski"
 #: glossary.cpp:130
 #, kde-format
 msgid "Rebuilding glossary cache..."
-msgstr "Pārbūvējam glosārija kešatmiņu..."
+msgstr "Pārbūvē glosārija kešatmiņu..."
 
 #: glossary.cpp:178
 #, kde-format
 msgid "Rebuilding cache... done."
-msgstr "Kešatmiņas pārbūvēšana ir pabeigta."
+msgstr "Pārbūvē kešatmiņu... pabeigts."
 
 #: grantleeformatter.cpp:97
 #, kde-format
@@ -202,7 +203,7 @@ msgstr "KDE glosārijs"
 #: grantleeformatter.cpp:102
 #, kde-format
 msgid "See also: %1"
-msgstr "Skatīt arī:  %1"
+msgstr "Skatīt arī: %1"
 
 #: grantleeformatter.cpp:122
 #, kde-format
@@ -212,7 +213,7 @@ msgstr "Meklēšanas rezultāti"
 #: grantleeformatter.cpp:123 searchengine.cpp:266
 #, kde-format
 msgid "Search Results for '%1':"
-msgstr "Meklēšanas rezultāti „%1“:"
+msgstr "Meklēšanas rezultāti vaicājumam „%1“:"
 
 #: infotree.cpp:79
 #, kde-format
@@ -223,13 +224,13 @@ msgstr "Pēc kategorijas"
 #: khelpcenter.kcfg:31
 #, kde-format
 msgid "Path to index directory."
-msgstr "Ceļš uz indeksu mapi."
+msgstr "Ceļš uz indeksa mapi."
 
 #. i18n: ectx: whatsthis, entry, group (Search)
 #: khelpcenter.kcfg:32
 #, kde-format
 msgid "Path to directory containing search indices."
-msgstr "Ceļš uz mapi, kur atrodas meklēšanas indeksi."
+msgstr "Ceļš uz mapi, kurā ir meklēšanas indeksi."
 
 #. i18n: ectx: label, entry, group (Layout)
 #: khelpcenter.kcfg:46
@@ -264,7 +265,7 @@ msgstr "Galvenā rīkjosla"
 #: mainwindow.cpp:61
 #, kde-format
 msgid "Search Error Log"
-msgstr "Meklēt kļūdu žurnālā"
+msgstr "Meklēšanas kļūdu žurnāls"
 
 #: mainwindow.cpp:118
 #, kde-format
@@ -289,12 +290,12 @@ msgstr "Satura rādītājs"
 #: mainwindow.cpp:207
 #, kde-format
 msgid "Go back to the table of contents"
-msgstr "Atgriezties uz satura rādītāju"
+msgstr "Atgriezties pie satura rādītāja"
 
 #: mainwindow.cpp:233
 #, kde-format
 msgid "&Last Search Result"
-msgstr "&Pēdējie meklēšanas rezultāti"
+msgstr "&Pēdējais meklēšanas rezultāts"
 
 #: mainwindow.cpp:261
 #, kde-format
@@ -315,7 +316,7 @@ msgstr "&Saturs"
 #: navigator.cpp:128
 #, kde-format
 msgid "Search Options"
-msgstr "Meklēšanas nosacījumi"
+msgstr "Meklēšanas opcijas"
 
 #: navigator.cpp:135
 #, kde-format
@@ -330,7 +331,7 @@ msgstr "Sākuma lapa"
 #: navigator.cpp:484
 #, kde-format
 msgid "KDE Help Center"
-msgstr "KDE Palīdzības centrs"
+msgstr "KDE palīdzības centrs"
 
 #: navigator.cpp:568
 #, kde-format
@@ -345,12 +346,11 @@ msgstr "Atjaunina meklēšanas indeksu..."
 #: navigator.cpp:671
 #, kde-format
 msgid "Updating search index... done."
-msgstr "Meklēšanas indekss ir atjaunināts."
+msgstr "Atjaunina meklēšanas indeksu... pabeigts."
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchTextEdit)
 #: pagesearchbar.ui:42
-#, fuzzy, kde-format
-#| msgid "Search..."
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Meklēt..."
@@ -359,24 +359,24 @@ msgstr "Meklēt..."
 #: pagesearchbar.ui:49
 #, kde-format
 msgid "Jump to next match"
-msgstr ""
+msgstr "Pāriet uz nākamo atbilstību"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
 #: pagesearchbar.ui:62
 #, kde-format
 msgid "Jump to previous match"
-msgstr ""
+msgstr "Pāriet uz iepriekšējo atbilstību"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, matchCaseCheckButton)
 #: pagesearchbar.ui:75
 #, kde-format
 msgid "Match case sensitive"
-msgstr ""
+msgstr "Reģistrjutīga atbilstība"
 
 #: printdoc.cpp:60
 #, kde-format
 msgid "Could not generate print preview."
-msgstr "Neizdevās ģenerēt drukas priekšskatījumu"
+msgstr "Neizdevās ģenerēt drukas priekšskatījumu."
 
 #: printdoc.cpp:96
 #, kde-format
@@ -392,17 +392,17 @@ msgstr "Kļūda: nav norādīts dokumenta tips."
 #: searchengine.cpp:64
 #, kde-format
 msgid "Error: No search handler for document type '%1'."
-msgstr "Kļūda: nav meklēšanas organizatora dokumenta tipam: „%1“."
+msgstr "Kļūda: dokumenta tipam „%1“ nav meklēšanas apstrādātāja."
 
 #: searchengine.cpp:234
 #, kde-format
 msgid "No valid search handler found."
-msgstr "Nav atrasts derīgs meklēšanas organizators."
+msgstr "Nav atrasts derīgs meklēšanas apstrādātājs."
 
 #: searchhandler.cpp:38
 #, kde-format
 msgid "Error executing search command '%1'."
-msgstr "Kļūda, izpildot meklēšanas komandu „%1“"
+msgstr "Kļūda, izpildot meklēšanas komandu „%1“."
 
 #: searchhandler.cpp:76
 #, kde-format
@@ -412,7 +412,7 @@ msgstr "Kļūda: %1"
 #: searchhandler.cpp:139 searchhandler.cpp:144
 #, kde-format
 msgid "'%1' not found, check your installation"
-msgstr "„%1“ nav atrasts — pārbaudiet instalāciju."
+msgstr "„%1“ nav atrasts — pārbaudiet instalāciju"
 
 #: searchhandler.cpp:149
 #, kde-format
@@ -442,17 +442,17 @@ msgstr "&Metode:"
 #: searchwidget.cpp:62
 #, kde-format
 msgid "Max. &results:"
-msgstr "Maks. &rezultāti:"
+msgstr "Maks. &rezultātu:"
 
 #: searchwidget.cpp:77
 #, kde-format
 msgid "&Scope selection:"
-msgstr "&Apgabala izvēle:"
+msgstr "&Tvēruma izvēle:"
 
 #: searchwidget.cpp:85
 #, kde-format
 msgid "Scope"
-msgstr "Apgabals"
+msgstr "Tvērums"
 
 #: searchwidget.cpp:337
 #, kde-format
@@ -476,7 +476,7 @@ msgstr "Viss"
 #, kde-format
 msgctxt "Label for scope that deselects all search subsections"
 msgid "None"
-msgstr "Neviens"
+msgstr "Nekas"
 
 #: searchwidget.cpp:345
 #, kde-format
