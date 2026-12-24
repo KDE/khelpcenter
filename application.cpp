@@ -61,10 +61,11 @@ void Application::newInstance()
     mMainWindow->show();
 
     const QStringList urls = mCmdParser.positionalArguments();
+    QUrl url;
     if (!urls.isEmpty()) {
-        const QUrl url = QUrl::fromUserInput(urls.at(0), QDir::currentPath());
-        mMainWindow->openUrl(url);
+        url = QUrl::fromUserInput(urls.at(0), QDir::currentPath());
     }
+    mMainWindow->openUrl(url);
 }
 
 void Application::restoreInstance()
@@ -75,6 +76,8 @@ void Application::restoreInstance()
 
 void Application::activate(const QStringList &arguments, const QString &workingDirectory)
 {
+    // If the user starts this app by clicking on the desktop file,
+    // do not navigate to the empty URL an already existing instance of this app.
     if (!arguments.isEmpty()) {
         mCmdParser.parse(arguments);
         const QStringList urls = mCmdParser.positionalArguments();
