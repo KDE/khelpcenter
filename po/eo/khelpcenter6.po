@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-25 01:06+0000\n"
 "PO-Revision-Date: 2023-09-29 06:55+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -75,13 +75,13 @@ msgstr "Info-paĝa subteno"
 msgid "Top-Level Documentation"
 msgstr "Ĝenerala dokumentaro"
 
-#: docmetainfo.cpp:79
+#: docmetainfo.cpp:86
 #, kde-format
 msgctxt "doctitle (language)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: docmetainfo.cpp:112
+#: docmetainfo.cpp:119
 #, kde-format
 msgctxt "Describes documentation entries that are in English"
 msgid "English"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-25 01:06+0000\n"
 "PO-Revision-Date: 2023-09-29 08:53+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -72,13 +72,13 @@ msgstr "Supporto de pagina initial"
 msgid "Top-Level Documentation"
 msgstr "Documentation de nivello culmine"
 
-#: docmetainfo.cpp:79
+#: docmetainfo.cpp:86
 #, kde-format
 msgctxt "doctitle (language)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: docmetainfo.cpp:112
+#: docmetainfo.cpp:119
 #, kde-format
 msgctxt "Describes documentation entries that are in English"
 msgid "English"

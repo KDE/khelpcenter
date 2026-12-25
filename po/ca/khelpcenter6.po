@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: khelpcenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:11+0000\n"
+"POT-Creation-Date: 2026-12-25 01:06+0000\n"
 "PO-Revision-Date: 2026-11-26 09:28+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -78,13 +78,13 @@ msgstr "Implementació de la pàgina Info"
 msgid "Top-Level Documentation"
 msgstr "Documentació del nivell superior"
 
-#: docmetainfo.cpp:79
+#: docmetainfo.cpp:86
 #, kde-format
 msgctxt "doctitle (language)"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: docmetainfo.cpp:112
+#: docmetainfo.cpp:119
 #, kde-format
 msgctxt "Describes documentation entries that are in English"
 msgid "English"
